@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[474],{99474:(e,t,u)=>{u.r(t),u.d(t,{default:()=>r});var a=u(95155);function r(e){let{...t}=e;return(0,a.jsx)("textarea",{...t})}}}]);
